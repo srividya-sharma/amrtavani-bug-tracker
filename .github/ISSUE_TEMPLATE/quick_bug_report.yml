@@ -1,6 +1,6 @@
 name: Quick Bug Report
 description: Report a bug using a short description
-title: ""
+title: "[Bug]: "
 labels:
   - bug
 body:
