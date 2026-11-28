@@ -4,6 +4,29 @@ title: ""
 labels:
   - bug
 body:
+   - type: dropdown
+    id: product
+    attributes:
+      label: Product
+      options:
+        - App
+        - Website
+    validations:
+      required: true
+  - type: dropdown
+    id: os
+    attributes:
+      label: OS
+      options:
+        - iOS
+        - Android
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version / environment
+      placeholder: e.g. v1.2.0, Chrome 120, Safari 17
   - type: textarea
     id: description
     attributes:
