@@ -1,0 +1,14 @@
+name: Quick Bug Report
+description: Report a bug using a short description
+title: ""
+labels:
+  - bug
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: Describe the bug and provide any relevant context.
+      placeholder: Describe the bug here...
+    validations:
+      required: true
